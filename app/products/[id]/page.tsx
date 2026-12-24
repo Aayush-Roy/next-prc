@@ -1,9 +1,11 @@
 import React from 'react'
 
-const page = () => {
+const page = async ({params}) => {
+    const {id} = await params; 
+    console.log(id)
   return (
     <div>
-      <h1>Product page</h1>
+      <h1>Product page {id}</h1>
     </div>
   )
 }
